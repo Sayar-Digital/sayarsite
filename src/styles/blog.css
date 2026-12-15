@@ -1,0 +1,193 @@
+/* Sayar blog. Builds on the landing page tokens (.sl) so it stays on-brand. */
+
+.sb-main {
+  padding-top: 64px;
+}
+
+/* Index header */
+.sb-hero {
+  background: var(--sl-blue);
+  color: #ffffff;
+  padding: clamp(40px, 6vw, 72px) var(--sl-gutter);
+}
+.sb-hero-inner {
+  max-width: 1200px;
+}
+.sb-hero h1 {
+  margin: 0;
+  font-family: var(--sl-display);
+  font-weight: 700;
+  font-size: clamp(40px, 6vw, 72px);
+  line-height: 1;
+  letter-spacing: -0.035em;
+}
+
+/* Post grid: soft boxes in rows, read left to right */
+.sb-list {
+  padding: clamp(40px, 5vw, 72px) var(--sl-gutter) clamp(56px, 7vw, 96px);
+}
+.sb-grid {
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+@media (max-width: 760px) {
+  .sb-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.sl .sb-card {
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid var(--sl-line-soft);
+  color: var(--sl-ink);
+  text-decoration: none;
+  transition: border-color 0.15s ease-out, background-color 0.15s ease-out;
+}
+.sl .sb-card:hover {
+  border-color: var(--sl-line);
+  background: var(--sl-pale);
+  color: var(--sl-ink);
+}
+.sl .sb-card:focus-visible {
+  outline: 3px solid var(--sl-blue);
+  outline-offset: 3px;
+}
+.sb-card h2 {
+  margin: 12px 0 0;
+  font-family: var(--sl-display);
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+.sb-card-excerpt {
+  margin: 12px 0 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--sl-muted);
+  flex: 1;
+}
+.sb-card-more {
+  margin-top: 20px;
+  font-weight: 600;
+  color: var(--sl-blue);
+}
+
+.sb-meta {
+  margin: 0;
+  font-family: var(--sl-mono);
+  font-size: 12px;
+  color: var(--sl-muted);
+}
+
+/* Article */
+.sb-article {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: clamp(40px, 6vw, 80px) var(--sl-gutter) clamp(56px, 7vw, 96px);
+}
+.sl .sb-back {
+  display: inline-block;
+  margin-bottom: 28px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.sb-article h1 {
+  margin: 0 0 16px;
+  font-family: var(--sl-display);
+  font-weight: 700;
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+.sb-body {
+  margin-top: 36px;
+  font-size: 18px;
+  line-height: 1.7;
+}
+.sb-body p {
+  margin: 0 0 22px;
+}
+.sb-body h2 {
+  margin: 44px 0 14px;
+  font-family: var(--sl-display);
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+.sb-body ul {
+  margin: 0 0 22px;
+  padding-left: 22px;
+}
+.sb-body li {
+  margin-bottom: 10px;
+  padding-left: 4px;
+}
+.sb-body li::marker {
+  color: var(--sl-blue);
+}
+.sl .sb-body a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.sb-figure {
+  margin: 32px 0;
+}
+.sb-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--sl-line-soft);
+}
+.sb-figure figcaption {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--sl-muted);
+}
+
+/* More posts */
+.sb-more {
+  background: var(--sl-pale);
+  padding: clamp(48px, 6vw, 80px) var(--sl-gutter);
+}
+.sb-more-inner {
+  max-width: 1100px;
+}
+.sb-more-grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 20px;
+}
+.sl .sb-more-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid var(--sl-line);
+  color: var(--sl-ink);
+  text-decoration: none;
+  transition: border-color 0.15s ease-out;
+}
+.sl .sb-more-card:hover {
+  border-color: var(--sl-blue);
+  color: var(--sl-ink);
+}
+.sb-more-title {
+  font-family: var(--sl-display);
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.2;
+}
+.sb-more-excerpt {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--sl-muted);
+}

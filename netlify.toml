@@ -1,15 +1,101 @@
 [build]
-  command = "npm run build:client"
-  functions = "netlify/functions"
-  publish = "dist/spa"
+  command = "pnpm build"
+  publish = "dist"
 
+[build.environment]
+  NODE_VERSION = "22"
 
-[functions]
-  external_node_modules = ["express"]
-  node_bundler = "esbuild"
-  
 [[redirects]]
+  from = "/login"
+  to = "https://app.usesayar.com/login"
+  status = 302
   force = true
+
+[[redirects]]
+  from = "/login/*"
+  to = "https://app.usesayar.com/login/:splat"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/signup"
+  to = "https://app.usesayar.com/signup"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/signup/*"
+  to = "https://app.usesayar.com/signup/:splat"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/forgot-password"
+  to = "https://app.usesayar.com/forgot-password"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/forgot-password/*"
+  to = "https://app.usesayar.com/forgot-password/:splat"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/reset-password"
+  to = "https://app.usesayar.com/reset-password"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/reset-password/*"
+  to = "https://app.usesayar.com/reset-password/:splat"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/reset-temporary-password"
+  to = "https://app.usesayar.com/reset-temporary-password"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/reset-temporary-password/*"
+  to = "https://app.usesayar.com/reset-temporary-password/:splat"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/privacy"
+  to = "https://app.usesayar.com/privacy"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/privacy/*"
+  to = "https://app.usesayar.com/privacy/:splat"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/terms"
+  to = "https://app.usesayar.com/terms"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/terms/*"
+  to = "https://app.usesayar.com/terms/:splat"
+  status = 302
+  force = true
+
+[[redirects]]
   from = "/api/*"
+  to = "https://api.usesayar.com/:splat"
   status = 200
-  to = "/.netlify/functions/api/:splat"
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
