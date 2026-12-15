@@ -1,0 +1,6 @@
+@tailwind base;
+
+html { color-scheme: light; }
+html, body, #root { margin: 0; padding: 0; min-height: 100%; }
+body { font-family: 'Instrument Sans', sans-serif; font-size: 13.5px; line-height: 1.5; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+button { cursor: pointer; }
